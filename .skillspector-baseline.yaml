@@ -1,0 +1,58 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.14.0
+rules: []
+fingerprints:
+- hash: sha256:5be4b3ecac8ed90e11a6ee5a6c92149a606f92283f5b3ed358dbf33ff6a5f5e7
+  rule_id: PE2
+  file: .github/workflows/ci.yml
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:74b6826b0772f6f59d39272990c56dd63bbc886c9a140fb1c124c85e436bd867
+  rule_id: PE5
+  file: .github/workflows/ci.yml
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:347c7f5c0a92536d1b310cf0de6ba503c2ed9de771137dfa1bd112afca6bdc94
+  rule_id: PE2
+  file: README.md
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:30bc7460ccf68339d521642a6713b00b9103df45da0e95ddb4f459bd2a5b189d
+  rule_id: PE2
+  file: README.md
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:6fd7afc7fab21fa4f31ac75080005c555f5f2647cae3717feb86677e1f00b936
+  rule_id: PE2
+  file: README.md
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:7e580a2c6151bd4311dbf1ef8572babdac62c494654803c2b4e5c5d209e4f28b
+  rule_id: PE2
+  file: README.md
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:b2831b7d50f9e307472f24c22cbcdb57fa7765041d0810ec261cc0f73909ad29
+  rule_id: PE2
+  file: README.md
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:de0e38c31bbfc081bd97b45251589c8d37455e09bdce64a47b5b9c614af28736
+  rule_id: TM2
+  file: .github/workflows/ci.yml
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:c1b0547f7d5f50eb398da181095cff86605634d5fba252eb02f3a162db454cc1
+  rule_id: TM1
+  file: Makefile
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:a4cde35e441bec7207ae3f3b797d029434248f155acd9d2b1e01d92b4f5a64a0
+  rule_id: TM1
+  file: Makefile
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:3b6028dbd2cf97498f65800ead70d56ba31a40f1bba045bbad42cea064f3d217
+  rule_id: TM1
+  file: Makefile
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:7a5b1207145f7c9bdd50db001bde7ee217bbdc12eb8a69796f62c29f2043061b
+  rule_id: TM1
+  file: Makefile
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
+- hash: sha256:a9e4173f74da3e04b4454590e5e5112d468d821600e0342c37905eb5141c57b1
+  rule_id: TM1
+  file: Makefile
+  reason: Audited expected application/CI behavior (verified clean, no vulnerability)
